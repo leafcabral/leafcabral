@@ -23,7 +23,11 @@
 
 <table align=center>
 	<tr>
-		<th colspan=2>Quite good</th>
+		<th colspan=2>
+			<img src="senku-pointing.png" width="240" height="0" />
+			Quite good
+			<img src="senku-pointing.png" width="240" height="0" />
+		</th>
 	</tr>
 	<tr>
 		<td colspan=2>
