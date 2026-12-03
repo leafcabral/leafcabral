@@ -13,7 +13,7 @@
 - Software that enables access from anywhere, always synced in
 - Control over your data, without trading off ease of use
 - Playing Minecraft and reading manga
-- Refactoring until quality improves
+<!-- - Refactoring until quality improves -->
 
 <h3>
 	<img src="triangle1.gif" height=20>
@@ -70,4 +70,4 @@
 
 ###
 
-<img src="/senku-pointing.png" height=60>
+<!-- <img src="/senku-pointing.png" height=60> -->
